@@ -1,0 +1,49 @@
+* {
+  margin: 0;
+  height: auto;
+  box-sizing: border-box;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+}
+.nav-bar {
+  display: flex;
+  padding: 1rem 6rem;
+  flex-direction: row;
+  height: auto;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  background-color: royalblue;
+  color: aliceblue;
+  text-align: center;
+}
+.i svg {
+  border: 1rem;
+  height: 80px;
+  width: 80px;
+  border: 1px solid blue;
+  padding: 1rem;
+  border-radius: 100px;
+}
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  row-gap: 1rem;
+  column-gap: 1rem;
+  padding: 2rem 0;
+}
+.appointment {
+  border: 4rem;
+  height: 10rem;
+  width: 15%;
+  border: 1px solid rgb(156, 20, 20);
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 2rem;
+  box-shadow: 10px 5px 5px rgba(0, 0, 0, 0.2);
+}
+.i svg path {
+  fill: black;
+}
